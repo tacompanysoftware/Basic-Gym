@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Basic Gym Jijel — Contact, horaires, localisation, réseaux sociaux.">
+    <title data-i18n="contact.title">Basic Gym — Contact & Horaires</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header" role="banner">
+        <div class="nav-bar">
+            <div class="container">
+                <div class="nav-inner">
+                    <a href="index.html" class="nav-logo" aria-label="Basic Gym - Accueil">
+                        <img src="images/logo.png" alt="" class="nav-logo-img" width="40" height="40" loading="lazy">
+                        <span class="nav-logo-text">
+                            <span class="nav-logo-main" data-i18n="nav.logoMain">BASIC GYM</span>
+                            <span class="nav-logo-sub" data-i18n="nav.logoSub">STRONG & FIT</span>
+                        </span>
+                    </a>
+                    <nav class="nav-links" id="navLinks" role="navigation" aria-label="Navigation principale">
+                        <a href="index.html" class="nav-link" data-i18n="nav.home">Accueil</a>
+                        <a href="services.html" class="nav-link" data-i18n="nav.services">Services</a>
+                        <a href="about.html" class="nav-link" data-i18n="nav.about">À Propos</a>
+                        <a href="contact.html" class="nav-link active" data-i18n="nav.contact">Contact</a>
+                    </nav>
+                    <div class="nav-actions">
+                        <div class="nav-lang" role="group" aria-label="Sélecteur de langue">
+                            <button class="nav-lang-btn active" data-lang="fr" aria-pressed="true" aria-label="Français">FR</button>
+                            <span class="nav-lang-sep" aria-hidden="true">/</span>
+                            <button class="nav-lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                            <span class="nav-lang-sep" aria-hidden="true">/</span>
+                            <button class="nav-lang-btn" data-lang="ar" aria-pressed="false" aria-label="العربية">AR</button>
+                        </div>
+                        <button class="nav-theme-toggle" id="themeToggle" aria-label="Basculer le thème" aria-pressed="false">
+                            <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                            <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                        </button>
+                        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+                            <span class="hamburger" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main role="main">
+        <section class="page-hero" aria-labelledby="page-title">
+            <div class="container">
+                <div class="page-hero-content">
+                    <span class="page-hero-badge" data-i18n="contact.pageBadge">CONTACT & HORAIRES</span>
+                    <h1 id="page-title" class="page-title" data-i18n="contact.pageTitle">Contact & Horaires Complets</h1>
+                    <p class="page-subtitle" data-i18n="contact.pageSubtitle">Localisation, tableaux détaillés hommes/femmes, réseaux sociaux</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote: Focus. Your body will thank you later -->
+        <section class="quote-banner">
+            <blockquote class="quote-banner-text" data-i18n="quotes.quote1">
+                «&nbsp;Focus. Your body will thank you later&nbsp;»
+            </blockquote>
+        </section>
+
+        <section class="section contact-info" aria-labelledby="contact-info-title">
+            <div class="container">
+                <header class="section-header" style="margin-bottom: var(--space-2xl);">
+                    <h2 id="contact-info-title" class="section-title" data-i18n="contact.contactsTitle">Nous Contacter</h2>
+                    <p class="section-subtitle" data-i18n="contact.contactsSubtitle">Trois façons simples de nous rejoindre — choisissez la vôtre</p>
+                </header>
+                <div class="contact-cards-grid">
+                    <!-- Instagram Card -->
+                    <article class="contact-card-large instagram-card">
+                        <a href="https://www.instagram.com/basic.gym.jijel/" target="_blank" rel="noopener" class="contact-card-link" aria-label="Instagram @basic.gym.jijel">
+                            <div class="contact-card-icon instagram">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </div>
+                            <div class="contact-card-content">
+                                <span class="contact-card-label" data-i18n="contact.instagramLabel">Instagram</span>
+                                <span class="contact-card-handle">@basic.gym.jijel</span>
+                            </div>
+                            <span class="contact-card-arrow" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </span>
+                        </a>
+                    </article>
+
+                    <!-- Facebook Card -->
+                    <article class="contact-card-large facebook-card">
+                        <a href="https://www.facebook.com/p/Basic-gym-61586927096253/" target="_blank" rel="noopener" class="contact-card-link" aria-label="Facebook Basic Gym Jijel">
+                            <div class="contact-card-icon facebook">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                            </div>
+                            <div class="contact-card-content">
+                                <span class="contact-card-label" data-i18n="contact.facebookLabel">Facebook</span>
+                                <span class="contact-card-handle">Basic Gym Jijel</span>
+                            </div>
+                            <span class="contact-card-arrow" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </span>
+                        </a>
+                    </article>
+
+                    <!-- Location Card -->
+                    <article class="contact-card-large location-card">
+                        <a href="https://www.google.com/maps/place/basic+gym+jijel/data=!4m2!3m1!1s0x12f261003f016697:0xef0ac2fc103caea9?sa=X&ved=1t:242&ictx=111" target="_blank" rel="noopener" class="contact-card-link" aria-label="Google Maps Basic Gym Jijel">
+                            <div class="contact-card-icon location">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/><path d="M6 21V16a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v5"/></svg>
+                            </div>
+                            <div class="contact-card-content">
+                                <span class="contact-card-label" data-i18n="contact.mapsLabel">Google Maps</span>
+                                <span class="contact-card-handle" data-i18n="contact.mapsValue">Rue des Frères Mekideche • RQC9+J8M</span>
+                            </div>
+                            <span class="contact-card-arrow" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo-badge" aria-label="Basic Gym - Accueil">
+                        <img src="images/logo.png" alt="" class="logo-img" width="56" height="56" loading="lazy">
+                        <div class="logo-text-block">
+                            <span class="logo-main" data-i18n="nav.logoMain">BASIC GYM</span>
+                            <span class="logo-sub" data-i18n="nav.logoSub">STRONG & FIT</span>
+                        </div>
+                    </a>
+                    <p class="footer-tagline" data-i18n="footer.tagline">Jijel, Algérie — Entraînement sérieux, sans compromis.</p>
+                </div>
+                <nav class="footer-nav" aria-label="Navigation pied de page">
+                    <h4 data-i18n="footer.navTitle">Navigation</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+                        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">À Propos</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-info">
+                    <h4 data-i18n="footer.infoTitle">Informations</h4>
+                    <address>
+                        <p data-i18n="footer.address">Rue des Frères Mekideche • Centre-ville de Jijel (Le Marché) • Plus Code : RQC9+J8M</p>
+                        <p data-i18n="footer.hours">Hommes: 6h-23h (sam-ven) | Femmes: horaires sur Instagram & Facebook</p>
+                    </address>
+                </div>
+                <div class="footer-social">
+                    <h4 data-i18n="footer.socialTitle">Suivez-nous</h4>
+                    <div class="social-links" role="list" aria-label="Réseaux sociaux">
+                        <a href="https://www.instagram.com/basic.gym.jijel/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/p/Basic-gym-61586927096253/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://www.google.com/maps/place/basic+gym+jijel/data=!4m2!3m1!1s0x12f261003f016697:0xef0ac2fc103caea9?sa=X&ved=1t:242&ictx=111" target="_blank" rel="noopener" class="social-link" aria-label="Google Maps">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/><path d="M6 21V16a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v5"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">© 2025 Basic Gym Jijel. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
